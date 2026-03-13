@@ -49,7 +49,7 @@ def simple_exception_handler(exc_type, exc, tb):
     sys.exit(1)
 
 
-sys.excepthook = simple_exception_handler
+# sys.excepthook = simple_exception_handler
 
 
 def load_config(path: Path):
@@ -220,7 +220,7 @@ APP_DIR = Path.cwd()
 setup_logger(APP_DIR)
 
 VISIBLE = [
-    'rdebug connector',
+    'ssh connector',
     'terminal'
 ]
 

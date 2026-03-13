@@ -8,7 +8,7 @@
 """
 from pathlib import Path
 from .connector import Connector
-from ..datasource import HostInfo, KeyLoginInfo, PasswordLoginInfo, AuthInfo, ConnectionInfo, SqLiteDataSource
+from ..datasource import HostInfo, KeyLoginInfo, PasswordLoginInfo, SqLiteDataSource
 from ..utils import DB_PATH
 
 

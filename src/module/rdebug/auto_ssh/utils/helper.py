@@ -30,4 +30,4 @@ def get_app_dir(app_name: str) -> Path:
 
 
 APP_DIR = get_app_dir('ssh_connect')
-DB_PATH = APP_DIR / 'rdebug.db'
+DB_PATH = APP_DIR / 'ssh.db'

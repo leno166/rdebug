@@ -3,6 +3,4 @@
 /.venv
 /release
 
-/release/ssh.db
-
 /tmp/rdebug.exe

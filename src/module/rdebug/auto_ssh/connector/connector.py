@@ -40,7 +40,7 @@ class Connector:
 
     def private_key_connect(self, key_info: str, key_type: str, key_fmt: str, passphrase: str = None):
         """
-        密钥连接 rdebug
+        密钥连接 ssh
 
         :param key_info: 密钥路径, 密钥字符串内容, 解析好的密钥
         :param key_type: 密钥加密类型, RSA, ECDSA, ED25519
