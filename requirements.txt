@@ -1,0 +1,8 @@
+mypy
+paramiko
+pywin32
+nuitka
+tqdm
+pydantic
+ordered-set
+zstandard
