@@ -2,5 +2,6 @@
 /.idea
 /.venv
 /release
+/logs
 
 /win_rdebug/rdebug.exe
