@@ -6,3 +6,4 @@ tqdm
 pydantic
 ordered-set
 zstandard
+puttykeys

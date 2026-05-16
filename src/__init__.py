@@ -10,4 +10,4 @@ from .helper import APP_DIR
 
 from .module import rdebug
 
-__all__ = ['APP_DIR', 'auto_ssh']
+__all__ = ['APP_DIR']

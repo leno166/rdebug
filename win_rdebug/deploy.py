@@ -1,5 +1,5 @@
 """
-@文件: tmp.script
+@文件: win_rdebug.script
 @作者: 雷小鸥
 @日期: 2026/3/10 09:22
 @许可: MIT License
@@ -15,6 +15,27 @@ if TYPE_CHECKING:
 from pathlib import Path
 
 with session:
+    session >> 'cd /'
+
+    session >> 'mount, chmod'
+
+    session.upload('', '')
+
+    session >> 'sync'
+
+    session('cd /')
+
+    session >> 'cd /'
+
+    session << 'cd /'
+
+    for line in session @ 'tail -f /syslog':
+        print(line)
+
+
+
+
+
     session.easy_cmd('cd /')
 
     session.easy_cmd('ls')

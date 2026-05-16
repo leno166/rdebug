@@ -3,4 +3,4 @@
 /.venv
 /release
 
-/tmp/rdebug.exe
+/win_rdebug/rdebug.exe

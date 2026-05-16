@@ -49,11 +49,13 @@ def simple_exception_handler(exc_type, exc, tb):
     sys.exit(1)
 
 
-sys.excepthook = simple_exception_handler
+# sys.excepthook = simple_exception_handler
 
 
 def load_config(path: Path):
     config_path = path / "config.py"
+
+    print(config_path)
 
     if not config_path.exists():
         logger.info(f"未找到配置文件 config.py: {config_path}")
